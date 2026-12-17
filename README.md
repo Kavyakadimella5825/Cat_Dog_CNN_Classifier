@@ -81,21 +81,21 @@ Overall accuracy	—	—	0.70	1,000
 The notebook also displays training/validation accuracy, training/validation loss and a confusion matrix.
 ## Result screenshots
 The screenshots below are from the uploaded notebook run. They are stored in the `screenshots/` folder.
-Sample cat and dog images
+## Sample cat and dog images
 ![Sample cat and dog images](screenshots/01_sample_cat_dog_images.png)
-CNN model summary
+## CNN model summary
 ![CNN model summary](screenshots/02_cnn_model_summary.png)
-Model fitting output
+## Model fitting output
 ![Model fitting output](screenshots/03_model_fitting_output.png)
-Accuracy curve
+## Accuracy curve
 ![Training and validation accuracy](screenshots/04_accuracy_curve.png)
-Loss curve
+## Loss curve
 ![Training and validation loss](screenshots/05_loss_curve.png)
-Confusion matrix
+## Confusion matrix
 ![Confusion matrix](screenshots/06_confusion_matrix.png)
-Evaluation results
+## Evaluation results
 ![Evaluation results](screenshots/07_evaluation_results.png)
-Classification report
+## Classification report
 ![Classification report](screenshots/08_classification_report.png)
 The recorded final epoch reached 66.78% training accuracy and 69.60% validation accuracy. Evaluation on the 1,000-image validation subset reported 69.60% accuracy and 0.5919 loss. These are the saved notebook results; a future rerun may produce different values. The validation subset is not a separate independent test set.
 ## Testing
