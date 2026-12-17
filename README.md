@@ -26,10 +26,33 @@ Validation/evaluation subset	1,000
 Note: TensorFlow Datasets reported that 1,738 corrupted images were skipped while preparing the dataset.
 ## Project structure
 ```text
-cat-dog-cnn-classifier/
-├── Cat_Dog_CNN_Classifier.ipynb   # Complete project notebook
-├── cat_dog_cnn_model.keras        # Saved trained CNN model (created by notebook)
-└── README.md
+Cat_Dog_CNN_Classifier/
+│
+├── results/
+│   └── results/
+│       ├── README.md
+│       ├── accuracy_curve.png
+│       ├── confusion_matrix_approx.png
+│       ├── evaluation_results.txt
+│       └── loss_curve.png
+│
+├── screenshots/
+│   ├── 01_sample_cat_dog_images.png
+│   ├── 02_cnn_model_summary.png
+│   ├── 03_model_fitting_output.png
+│   ├── 04_accuracy_curve.png
+│   ├── 05_loss_curve.png
+│   ├── 06_confusion_matrix.png
+│   ├── 07_evaluation_results.png
+│   └── 08_classification_report.png
+│
+├── src/
+│   └── train.py
+│
+├── .gitignore
+├── Cat_Dog_CNN_Classifier.ipynb
+├── README.md
+└── requirements.txt
 ```
 ## Setup
 Open the notebook in Google Colab or Jupyter Notebook.
